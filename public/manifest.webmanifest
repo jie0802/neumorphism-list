@@ -1,0 +1,17 @@
+{
+  "name": "List",
+  "short_name": "List",
+  "description": "Neumorphism Todo list with multi-device cloud sync",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e6ebf2",
+  "theme_color": "#e6ebf2",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

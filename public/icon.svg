@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2f5fa" />
+      <stop offset="100%" stop-color="#dce3ee" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5d7bff" />
+      <stop offset="100%" stop-color="#3d5ce8" />
+    </linearGradient>
+    <filter id="neu" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="14" dy="14" stdDeviation="16" flood-color="#bcc7d8" flood-opacity="0.9" />
+      <feDropShadow dx="-12" dy="-12" stdDeviation="14" flood-color="#ffffff" flood-opacity="0.95" />
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#bg)" />
+  <rect x="72" y="72" width="368" height="368" rx="88" fill="#e6ebf2" filter="url(#neu)" />
+  <g stroke="url(#accent)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M148 186l24 24 44-48" />
+    <path d="M256 186h104" />
+    <path d="M148 266l24 24 44-48" />
+    <path d="M256 266h104" />
+    <circle cx="174" cy="346" r="14" fill="url(#accent)" stroke="none" />
+    <path d="M256 346h104" opacity="0.55" />
+  </g>
+</svg>
